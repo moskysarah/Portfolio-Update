@@ -11,10 +11,10 @@ export default function Footer() {
         </div>
 
         <div className="social-icons">
-          <a href="#" aria-label="GitHub">
+          <a href="https://github.com/moskysarah?tab=overview&from=2024-12-01&to=2024-12-31" aria-label="GitHub">
             <FaGithub />
           </a>
-          <a href="#" aria-label="LinkedIn">
+          <a href="https://www.linkedin.com/in/sarah-ngoya-80b0322b1/" aria-label="LinkedIn">
             <FaLinkedin />
           </a>
           <a href="#" aria-label="Facebook">
