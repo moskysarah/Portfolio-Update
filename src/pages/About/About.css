@@ -103,3 +103,23 @@
     color:#333333;
     text-align:left;
 }
+
+
+@media (max-width: 768px) {
+    .about {
+        margin: 40px auto;
+        padding: 20px;
+    }
+    .content {
+        flex-direction: column; /* Aligne la photo au-dessus du texte */
+        gap: 40px;
+    }
+    .photo-card {
+        width: 280px; /* Réduit la taille du bloc photo */
+        height: 370px;
+    }
+    .text-about p {
+        font-size: 16px;
+        text-align: center; /* Plus lisible sur smartphone */
+    }
+}

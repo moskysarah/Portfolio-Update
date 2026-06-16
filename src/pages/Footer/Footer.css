@@ -34,3 +34,12 @@
     transform:translateY(-4px) scale(1.2);
     color:white;
 }
+
+
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column; /* Empile les éléments du footer verticalement */
+        gap: 20px;
+        text-align: center;
+    }
+}

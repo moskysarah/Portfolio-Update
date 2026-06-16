@@ -116,3 +116,32 @@
     background:#333;
     color:#fff;
 }
+
+/* --- MEDIAS QUERIES (RESPONSIVE MOBILE CORRIGÉ) --- */
+
+@media (max-width: 768px) {
+    .project {
+        margin: 40px auto;
+        padding: 20px; /* Conserve un espace de sécurité sur les côtés de l'écran */
+    }
+    
+    .projects-container {
+        grid-template-columns: 1fr; /* Reste sur une seule colonne */
+        gap: 30px;                  /* Espace vertical entre chaque carte */
+        justify-items: center;      /* 🌟 MAGIE : Centre parfaitement les cartes horizontalement */
+        width: 100%;
+    }
+
+    .project-card {
+        width: 100%;                /* Permet à la carte d'être fluide */
+        max-width: 340px;           /* 🌟 Évite que la carte soit collée aux bords et garde une belle taille */
+        margin: 0 auto;             /* Assure un centrage parfait au pixel près */
+    }
+}
+
+/* Ajustement pour les écrans encore plus petits (Téléphones < 400px) */
+@media (max-width: 400px) {
+    .project-card {
+        max-width: 100%;            /* Laisse la carte prendre la largeur disponible sur les mini-écrans */
+    }
+}

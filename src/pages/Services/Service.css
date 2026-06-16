@@ -66,3 +66,30 @@
     color:#343232;
     line-height:1.6;
 }
+
+
+/* À ajouter à la fin de ton fichier services.css */
+@media (max-width: 768px) {
+    
+    .services {
+        margin: 40px auto;
+        padding: 20px; /* Réduit les gros espacements pour gagner de la place */
+    }
+
+    .title {
+        font-size: 30px; /* Adapte la taille du titre sur mobile */
+        margin-bottom: 40px;
+    }
+
+    .services-container {
+        flex-direction: column; /* Aligne les cartes verticalement (les unes sous les autres) */
+        align-items: center;    /* Centre les cartes horizontalement sur l'écran */
+        gap: 25px;              /* Réduit un peu l'espace entre les cartes */
+    }
+
+    .service-card {
+        width: 100%;          /* Permet à la carte de s'adapter à l'écran du téléphone */
+        max-width: 320px;     /* Empêche la carte de devenir trop géante sur les grandes briques mobiles */
+        padding: 30px 20px;   /* Réduit le padding interne pour que le texte respire */
+    }
+}

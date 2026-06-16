@@ -60,3 +60,17 @@
   display: block;
 }
 
+@media (max-width: 768px) {
+    .snake-section-container {
+        margin-right: auto; /* Annule le gros décalage de la version bureau */
+        margin-left: auto;  /* Centre proprement le conteneur du jeu */
+        margin-top: 2rem;
+        margin-bottom: 2rem;
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .cyber-snake-box {
+        padding: 0.25rem; /* Réduit légèrement la bordure lumineuse sur mobile */
+    }
+}

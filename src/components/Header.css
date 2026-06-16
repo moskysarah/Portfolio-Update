@@ -99,3 +99,47 @@ ul{
     transform:scale(1.15);
     text-shadow:0 0 8px rgba(119,119,119,0.8);
 }
+
+
+/* À ajouter à la fin de ton fichier header.css */
+@media (max-width: 768px) {
+    
+    .header {
+        width: 92%;          /* On élargit un peu le header sur mobile pour gagner de la place */
+        top: 10px;           /* On le rapproche du bord haut */
+        padding: 10px 20px;  /* On réduit le padding interne */
+        border-radius: 20px; /* Des arrondis légèrement plus discrets */
+    }
+
+    .logo h1 {
+        font-size: 18px;     /* On réduit la taille du logo pour qu'il ne prenne pas tout l'écran */
+    }
+
+    /* 1. ON CACHE LES LIENS TEXTUELS (Trop larges pour un écran de téléphone) */
+    ul.links {
+        display: none; 
+    }
+
+    /* 2. ON AJUSTE LES ICONS POUR QU'ELLES SOIENT BIEN VISIBLES */
+    .icons {
+        gap: 14px;           /* On resserre un peu les icônes entre elles */
+    }
+
+    .icons li {
+        font-size: 18px;     /* On réduit légèrement la taille des icônes */
+    }
+}
+
+/* Optionnel : Si tu as de très petits téléphones (< 360px) */
+@media (max-width: 360px) {
+    .header {
+        width: 95%;
+        padding: 10px 15px;
+    }
+    .logo h1 {
+        font-size: 16px;
+    }
+    .icons {
+        gap: 10px;
+    }
+}

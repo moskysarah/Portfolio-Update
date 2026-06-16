@@ -1,148 +1,147 @@
-.hero{
-display:flex;
-/* position:relative; */
-justify-content: center; /* Centre le contenu horizontalement */
-align-items: center;
-width:100%;
-height: 120vh;
-overflow:hidden;
+
+
+/* ==========================================================================
+   STYLE DESKTOP (ORDINATEUR)
+   ========================================================================== */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
+
+.hero {
+    display: flex;
+    justify-content: center; /* Centre le contenu horizontalement */
+    align-items: center;
+    width: 100%;
+    height: 120vh;
+    overflow: hidden;
+}
+
 .hero-container {
- display: flex;
-  /* trunk-ignore(git-diff-check/error) */
-  flex-direction: column; 
-  align-items: center;
-  gap: 40px;               /* Espace fluide entre le bloc du haut et les boutons */
-  max-width: 1000px; 
-  width: 90%; /* Espace entre le header et les boutons */
-  
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    gap: 40px;               /* Espace fluide entre le bloc du haut et les boutons */
+    max-width: 1000px; 
+    width: 90%; 
 }
+
 .hero-header {
-  display: flex;
-  flex-direction: row; /* Aligne image et texte horizontalement */
-  align-items: center;
-  justify-content: center;
-  gap: 40px; /* Espace entre l'image et le texte */
+    display: flex;
+    flex-direction: row;     /* Aligne image et texte horizontalement sur PC */
+    align-items: center;
+    justify-content: center;
+    gap: 40px;               /* Espace entre l'image et le texte */
+    width: 100%;
 }
-/* .hero-image{
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-} */
+
 .hero-image-wrapper {
-  width: 370px;  /* Taille du cercle */
-  height: 370px;
-  border-radius: 50%; /* Rend le container circulaire */
-  overflow: hidden; /* Coupe tout ce qui dépasse du cercle */
-  border: 4px solid  #2b2929; /* Optionnel : un contour rouge comme l'écharpe */
-  box-shadow: 0 10px 25px rgba(0,0,0,0.1); 
-  flex-shrink: 0;/* Petite ombre portée */
+    width: 370px;            /* Taille du cercle sur PC */
+    height: 370px;
+    border-radius: 50%;      /* Rend le container circulaire */
+    overflow: hidden;        /* Coupe tout ce qui dépasse du cercle */
+    border: 4px solid #2b2929; 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1); 
+    flex-shrink: 0;
 }
+
 .hero-image {
-  width: 100%;
-  height: 100%;
-  object-fit: cover; /* L'image remplit le cercle sans se déformer */
-  object-position: center top; /* Centre sur le visage */
+    width: 100%;
+    height: 100%;
+    object-fit: cover;       /* L'image remplit le cercle sans se déformer */
+    object-position: center top; 
 }
 
 /* Style du texte */
 .hero-text-wrapper {
-  display: flex;
-  flex-direction: column;
+    display: flex;
+    flex-direction: column;
 }
 
 .hero-title {
-  font-size: 48px;
-  font-weight: 800;
-  color: #2b2929;
-  line-height: 1.2;
-  margin: 0;
+    font-size: 48px;
+    font-weight: 800;
+    color: #2b2929;
+    line-height: 1.2;
+    margin: 0;
 }
-/* .content{
-  position: relative;
-  z-index: 1;
-} */
+
+/* BOUTONS (Si réactivés plus tard) */
 .hero-actions {
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
-  gap: 25px; /* Espace entre les boutons */
-}
-/* .buttn-primary{
-  position: absolute;
-  top: 85%;
-  left: 20%;
-  transform: translate(-50%, -50%);
-  display: flex;
-  gap: 20px;
-} */
-
-a.buttn-primary {
-  text-decoration: none;
-  padding: 12px 30px;
-  border-radius: 8px;
-  font-size: 16px;
-  font-weight: 600;
-  color: #2b2929;
-  border: 2px solid #373737;
-  transition: all 0.3s ease;
-  text-align: center;
-  display: inline-block;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 25px; 
 }
 
-
-a.buttn-secondary {
-  text-decoration: none;
-  padding: 12px 30px;
-  border-radius: 8px;
-  font-size: 16px;
-  font-weight: 600;
-  color: #2b2929;
-  border: 2px solid #373737;
-  transition: all 0.3s ease;
-  text-align: center;
-  display: inline-block;
-}
-
-
-.buttn-primary a:hover{
-  background: #777777;
-  color: white;
-  transform: translateY(-3px);
-  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
-}
-/* --- MEDIAS QUERIES (RESPONSIVE MOBILE) --- */
-@media (max-width: 768px) {
-  .hero-container {
-    gap: 30px;
-  }
-
-  .hero-header {
-    flex-direction: column; /* L'image passe AU-DESSUS du texte */
+a.buttn-primary, a.buttn-secondary {
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #2b2929;
+    border: 2px solid #373737;
+    transition: all 0.3s ease;
     text-align: center;
-    gap: 20px;
-  }
-  
-  .hero-image-wrapper {
-    width: 260px;  /* Réduction de la taille du cercle sur mobile pour que ça passe partout */
-    height: 260px;
-  }
-  
-  .hero-title {
-    font-size: 32px; /* Texte légèrement plus petit sur mobile */
-  }
-  
-  .hero-actions {
-    flex-direction: column; /* Les boutons s'empilent verticalement */
-    width: 100%;
-    gap: 15px;
-  }
-  
-  a.buttn-primary, a.buttn-secondary {
-    width: 100%; /* Les boutons prennent la largeur disponible du container mobile */
-    max-width: 280px; /* Limite leur largeur pour ne pas qu'ils soient géants */
-    box-sizing: border-box;
-  }
+    display: inline-block;
+}
+
+.buttn-primary a:hover {
+    background: #777777;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* ==========================================================================
+   --- MEDIAS QUERIES (RESPONSIVE MOBILE) ---
+   ========================================================================== */
+
+@media (max-width: 768px) {
+    .hero {
+        height: auto;
+        padding: 80px 0 40px 0; /* Donne de l'espace au lieu du 120vh rigide */
+    }
+
+    .hero-header {
+        flex-direction: column; /* FORCE le texte à descendre SOUS l'image */
+        text-align: center;     /* Centre le texte horizontalement */
+        gap: 30px;              /* Espace entre l'image centrée et le texte en dessous */
+    }
+
+    .hero-image-wrapper {
+        width: 260px;           /* Réduit la taille du cercle pour les écrans de smartphones */
+        height: 260px;
+        margin: 0 auto;         /* Force le centrage parfait de l'image */
+    }
+
+    .hero-title {
+        font-size: 34px;        /* Titre légèrement plus petit pour éviter les retours à la ligne bizarres */
+    }
+
+    .hero-actions {
+        flex-direction: column; /* Empile les boutons si tu les réactives */
+        width: 100%;
+        align-items: center;
+        gap: 15px;
+    }
+
+    a.buttn-primary, a.buttn-secondary {
+        width: 100%;
+        max-width: 280px;       /* Évite que les boutons soient trop géants */
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 28px;        /* Encore plus compact pour les tout petits téléphones */
+    }
+    
+    .hero-image-wrapper {
+        width: 220px;           /* On adapte le cercle pour les mini écrans */
+        height: 220px;
+    }
 }
