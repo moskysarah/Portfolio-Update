@@ -8,9 +8,10 @@ body{
   margin:0;
   min-height:100vh;
   background:#ffffff;
+  overflow-x: hidden; /* Sécurité ultime anti-scroll horizontal sur tout le site */
 }
 
-/* HEADER */
+/* HEADER DESKTOP */
 
 .header{
     position: fixed;
@@ -35,14 +36,12 @@ body{
 }
 
 /* Scroll Effect */
-
 .header.scroll{
     background: rgba(15,15,15,0.75);
     backdrop-filter: blur(16px);
 }
 
 /* LOGO */
-
 .logo h1{
     color:#ddd;
     letter-spacing:2px;
@@ -55,7 +54,6 @@ body{
 }
 
 /* LINKS */
-
 ul{
     display:flex;
     list-style:none;
@@ -70,15 +68,12 @@ ul{
     transition:0.3s;
 }
 
-/* Hover */
-
 .links li a:hover{
     color:#777777;
     text-shadow:0 0 8px rgba(119,119,119,0.7);
 }
 
 /* ICONS */
-
 .icons{
     display:flex;
     gap:18px;
@@ -101,45 +96,72 @@ ul{
 }
 
 
-/* À ajouter à la fin de ton fichier header.css */
+/* ==========================================================================
+   --- MEDIAS QUERIES (RESPONSIVE MOBILE COLLÉ ET COMPLET) ---
+   ========================================================================== */
 @media (max-width: 768px) {
     
     .header {
-        width: 92%;          /* On élargit un peu le header sur mobile pour gagner de la place */
-        top: 10px;           /* On le rapproche du bord haut */
-        padding: 10px 20px;  /* On réduit le padding interne */
-        border-radius: 20px; /* Des arrondis légèrement plus discrets */
+        width: 100%;          /* Prend toute la largeur de l'écran mobile */
+        top: 0;               /* Collé tout en haut sans espace */
+        left: 0;              /* Aligné parfaitement à gauche */
+        transform: none;      /* Supprime le centrage desktop devenu inutile */
+        border-radius: 0;     /* Supprime les arrondis pour faire une vraie barre droite */
+        border-left: none;    /* Enlève les bordures inutiles sur les côtés */
+        border-right: none;
+        border-top: none;
+        padding: 15px 20px;   /* Ajustement du padding interne */
+        
+        display: flex;
+        flex-direction: column; /* Organise le header en blocs verticaux (Haut: Logo/Icons, Bas: Liens) */
+        gap: 15px;            /* Espace entre le bloc du haut et les liens */
+    }
+
+    /* Conteneur invisible pour maintenir le logo et les icônes sur la même ligne en haut */
+    .header .logo, .header .icons {
+        display: flex;
+        align-items: center;
     }
 
     .logo h1 {
-        font-size: 18px;     /* On réduit la taille du logo pour qu'il ne prenne pas tout l'écran */
+        font-size: 18px;      /* Logo compact pour mobile */
     }
 
-    /* 1. ON CACHE LES LIENS TEXTUELS (Trop larges pour un écran de téléphone) */
+    /* Réactivation propre et fluide des liens de pages pour mobile */
     ul.links {
-        display: none; 
+        display: flex;        
+        flex-direction: row;  /* Aligne les liens horizontalement */
+        flex-wrap: wrap;      /* Permet de revenir à la ligne proprement si l'écran est trop petit */
+        justify-content: center; /* Centre les liens au milieu de l'écran */
+        gap: 15px;            /* Espace condensé pour mobile */
+        width: 100%;
+        padding-top: 8px;
+        border-top: 1px solid rgba(255, 255, 255, 0.1); /* Ligne de séparation très discrète */
     }
 
-    /* 2. ON AJUSTE LES ICONS POUR QU'ELLES SOIENT BIEN VISIBLES */
+    .links li a {
+        font-size: 14px;      /* Taille de texte adaptée aux smartphones */
+    }
+
+    /* Ajuste les icônes réseaux sociaux */
     .icons {
-        gap: 14px;           /* On resserre un peu les icônes entre elles */
+        gap: 14px;           
     }
 
     .icons li {
-        font-size: 18px;     /* On réduit légèrement la taille des icônes */
+        font-size: 18px;     
     }
 }
 
-/* Optionnel : Si tu as de très petits téléphones (< 360px) */
+/* Optimisation pour les très petits smartphones (< 360px) */
 @media (max-width: 360px) {
     .header {
-        width: 95%;
-        padding: 10px 15px;
+        padding: 12px 15px;
     }
-    .logo h1 {
-        font-size: 16px;
-    }
-    .icons {
+    ul.links {
         gap: 10px;
+    }
+    .links li a {
+        font-size: 13px;
     }
 }

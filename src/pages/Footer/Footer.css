@@ -35,11 +35,35 @@
     color:white;
 }
 
-
+/* À ajouter tout à la fin de ton fichier footer.css */
 @media (max-width: 768px) {
+    
+    .footer {
+        width: 100%;
+        overflow: hidden;       /* Conserve la sécurité anti-débordement gauche/droite */
+        padding: 40px 20px 50px 20px; /* 🌟 Augmente le padding du bas (50px) pour ne plus couper les icônes */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
     .footer-container {
-        flex-direction: column; /* Empile les éléments du footer verticalement */
-        gap: 20px;
+        width: 100%;        
+        max-width: 100%;
+        flex-direction: column; /* Empile le texte et les icônes */
+        gap: 25px;              /* Donne un peu plus d'espace entre le texte et les icônes */
         text-align: center;
+    }
+
+    .social-icons {
+        display: flex;
+        justify-content: center; 
+        align-items: center;
+        padding: 5px 0;         /* 🌟 Zone de sécurité pour que l'effet hover (agrandissement) ne soit pas rogné */
+        width: 100%;
+    }
+    
+    .social-icons a {
+        display: inline-block; /* Permet aux transformations (scale/translate) de bien s'appliquer sans bugger */
     }
 }

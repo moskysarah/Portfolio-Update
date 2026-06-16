@@ -19,19 +19,31 @@ export default function Hero() {
               className="hero-image"
             />
           </div>
+          
           <div className="hero-text-wrapper">
             <h1 className="hero-title">
               Hi !<br />
               I'm Sarah Ngoya
             </h1>
+
+            {/* 🌟 AJOUT DES DEUX NOUVEAUX BOUTONS CORRIGÉS */}
+            <div className="hero-actions">
+              <a 
+                href="/mon-cv.pdf" 
+                download="CV_Sarah_Ngoya.pdf" 
+                className="buttn-primary"
+              >
+                Download  CV
+              </a>
+              <a 
+                href="#contact" 
+                className="buttn-secondary"
+              >
+                Contact-Me
+              </a>
+            </div>
           </div>
         </div>
-
-        {/* Section inférieure : Les Boutons
-        <div className="hero-actions">
-          <a href="#contact" className="buttn-primary">Contact</a>
-          <a href="#about" className="buttn-secondary">Who I Am</a>
-        </div> */}
 
       </div>
     </div>
