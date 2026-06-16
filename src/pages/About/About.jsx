@@ -25,7 +25,7 @@ function About() {
             {/* FRONT IMAGE */}
 
             <div className="photo-front">
-              <img src="src/assets/images/sarah ecran.png" alt="" />
+              <img src="public/sarah ecran.png" alt="" />
             </div>
 
             {/* BACK IMAGE */}
