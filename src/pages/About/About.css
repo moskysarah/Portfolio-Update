@@ -110,6 +110,9 @@
         margin: 40px auto;
         padding: 20px;
     }
+    .tittle{
+        font-size:32px;
+    }
     .content {
         flex-direction: column; /* Aligne la photo au-dessus du texte */
         gap: 40px;
